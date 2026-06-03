@@ -86,6 +86,14 @@ def draw_figures(rows: list[dict[str, str]], out_dir: Path) -> None:
         useSVG=False,
     )
     overview.save(figure_dir / "model_overview.png")
+    overview_svg = Draw.MolsToGridImage(
+        mols,
+        molsPerRow=4,
+        subImgSize=(420, 300),
+        legends=legends,
+        useSVG=True,
+    )
+    (figure_dir / "model_overview.svg").write_text(overview_svg, encoding="utf-8")
 
     grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
     for row in valid_rows:
@@ -102,6 +110,14 @@ def draw_figures(rows: list[dict[str, str]], out_dir: Path) -> None:
             useSVG=False,
         )
         image.save(figure_dir / f"{linker_class}.png")
+        svg = Draw.MolsToGridImage(
+            class_mols,
+            molsPerRow=3,
+            subImgSize=(420, 300),
+            legends=class_legends,
+            useSVG=True,
+        )
+        (figure_dir / f"{linker_class}.svg").write_text(svg, encoding="utf-8")
 
 
 def write_csv(rows: list[dict[str, str]], out_path: Path) -> None:
@@ -132,7 +148,7 @@ def write_report(rows: list[dict[str, str]], out_path: Path) -> None:
         "",
         "## Overview Figure",
         "",
-        "![Model overview](figures/model_overview.png)",
+        "![Model overview](figures/model_overview.svg)",
         "",
         "## Class Figures",
         "",
@@ -143,7 +159,7 @@ def write_report(rows: list[dict[str, str]], out_path: Path) -> None:
             [
                 f"### {linker_class}",
                 "",
-                f"![{linker_class}](figures/{linker_class}.png)",
+                f"![{linker_class}](figures/{linker_class}.svg)",
                 "",
             ]
         )

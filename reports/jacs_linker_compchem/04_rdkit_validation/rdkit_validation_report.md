@@ -11,37 +11,37 @@ Input: `reports/jacs_linker_compchem/02_model_library/model_set.csv`
 
 ## Overview Figure
 
-![Model overview](figures/model_overview.png)
+![Model overview](figures/model_overview.svg)
 
 ## Class Figures
 
 ### arylsulfate_self_immolative
 
-![arylsulfate_self_immolative](figures/arylsulfate_self_immolative.png)
+![arylsulfate_self_immolative](figures/arylsulfate_self_immolative.svg)
 
 ### disulfide
 
-![disulfide](figures/disulfide.png)
+![disulfide](figures/disulfide.svg)
 
 ### hydrazone
 
-![hydrazone](figures/hydrazone.png)
+![hydrazone](figures/hydrazone.svg)
 
 ### orthoester
 
-![orthoester](figures/orthoester.png)
+![orthoester](figures/orthoester.svg)
 
 ### oxime
 
-![oxime](figures/oxime.png)
+![oxime](figures/oxime.svg)
 
 ### pyridazinedione
 
-![pyridazinedione](figures/pyridazinedione.png)
+![pyridazinedione](figures/pyridazinedione.svg)
 
 ### self_immolative_spacer
 
-![self_immolative_spacer](figures/self_immolative_spacer.png)
+![self_immolative_spacer](figures/self_immolative_spacer.svg)
 
 ## Validation Table
 
