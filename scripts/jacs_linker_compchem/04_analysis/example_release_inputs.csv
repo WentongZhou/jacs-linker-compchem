@@ -1,0 +1,6 @@
+model_id,deltaG_kcal_mol,accessibility
+HYD_01,22.0,0.85
+OXI_01,28.0,0.80
+ORT_01,24.5,0.60
+DIS_01,18.0,0.40
+ARS_01,20.0,0.55

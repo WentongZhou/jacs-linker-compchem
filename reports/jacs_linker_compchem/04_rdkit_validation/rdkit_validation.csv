@@ -1,0 +1,17 @@
+model_id,linker_class,role,input_smiles,valid,canonical_smiles,formula,mol_weight,heavy_atoms,formal_charge,ring_count,hetero_atoms,warnings
+HYD_01,hydrazone,minimal_hydrolysis_model,CC(C)=NNC(=O)OC,yes,COC(=O)NN=C(C)C,C5H10N2O2,130.147,9,0,0,4,
+HYD_02,hydrazone,aryl_hydrazone_model,CC(C)=NNc1ccc(OC)cc1,yes,COc1ccc(NN=C(C)C)cc1,C10H14N2O,178.235,13,0,1,3,
+HYD_03,hydrazone,doxorubicin_mimic,CC(C)=NNC(=O)COc1ccccc1,yes,CC(C)=NNC(=O)COc1ccccc1,C11H14N2O2,206.245,15,0,1,4,
+OXI_01,oxime,minimal_oxime_model,CC(C)=NOC(=O)OC,yes,COC(=O)ON=C(C)C,C5H9NO3,131.131,9,0,0,4,
+OXI_02,oxime,aryl_oxime_model,CC(C)=NOc1ccc(OC)cc1,yes,COc1ccc(ON=C(C)C)cc1,C10H13NO2,179.219,13,0,1,3,
+OXI_03,oxime,benzylic_payload_mimic,CC(C)=NOCOc1ccccc1,yes,CC(C)=NOCOc1ccccc1,C10H13NO2,179.219,13,0,1,3,connectivity should be manually checked against intended oxime ether payload mimic
+ORT_01,orthoester,linear_orthoester,CC(OC)(OC)OC,yes,COC(C)(OC)OC,C5H12O3,120.148,8,0,0,3,
+ORT_02,orthoester,cyclic_5_member_model,CC1(OC)OCCO1,yes,COC1(C)OCCO1,C5H10O3,118.132,8,0,1,3,
+ORT_03,orthoester,cyclic_6_member_model,CC1(OC)OCCCO1,yes,COC1(C)OCCCO1,C6H12O3,132.159,9,0,1,3,
+DIS_01,disulfide,minimal_disulfide,CSSCC(=O)OC,yes,COC(=O)CSSC,C4H8O2S2,152.240,8,0,0,4,
+DIS_02,disulfide,hindered_disulfide,CC(C)(SSc1ccccn1)C,yes,CC(C)(C)SSc1ccccn1,C9H13NS2,199.344,12,0,1,3,
+PD_01,pyridazinedione,pd_core_placeholder,CN1NC(=O)C=C(C(=O)N(C)C)C1=O,yes,CN(C)C(=O)c1cc(=O)[nH]n(C)c1=O,C8H11N3O3,197.194,14,0,1,6,placeholder chemistry: redraw exact pyridazinedione model before production
+ARS_01,arylsulfate_self_immolative,pab_arylsulfate_model,O=S(=O)(O)Oc1ccc(COC(=O)NC)cc1,yes,CNC(=O)OCc1ccc(OS(=O)(=O)O)cc1,C9H11NO6S,261.255,17,0,1,8,
+ARS_02,arylsulfate_self_immolative,nitro_arylsulfate_model,O=S(=O)(O)Oc1cc([N+](=O)[O-])ccc1COC(=O)NC,yes,CNC(=O)OCc1ccc([N+](=O)[O-])cc1OS(=O)(=O)O,C9H10N2O8S,306.252,20,0,1,11,
+PAB_01,self_immolative_spacer,post_trigger_pab,NC(=O)OCc1ccc(O)cc1,yes,NC(=O)OCc1ccc(O)cc1,C8H9NO3,167.164,12,0,1,4,
+PAB_02,self_immolative_spacer,post_trigger_pab_aniline,NC(=O)Nc1ccc(CO)cc1,yes,NC(=O)Nc1ccc(CO)cc1,C8H10N2O2,166.180,12,0,1,4,

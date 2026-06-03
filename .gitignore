@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Large local simulation outputs
+*.trr
+*.xtc
+*.edr
+*.tpr
+*.cpt
+*.log
+*.out
+*.wfn
+*.gbw
+*.hess
+mdrun*
+traj*
